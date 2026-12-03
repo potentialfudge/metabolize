@@ -1,5 +1,5 @@
 """
-Meta Continuous Acquisition Blending for batch Bayesian optimization.
+Meta Continuous Acquisition Blending for batch Bayesian optimization. (version 1.1.1)
 
 A single self-deriving method: instead of choosing one acquisition function per
 batch (discrete switching) or combining them with hand-tuned coefficients, it
